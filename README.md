@@ -42,6 +42,13 @@ sequence where the mathematics gets implemented rather than called.
 Its dataset is committed as **`stock.csv`** — daily closes from January 2012 for
 AAPL, BA, T, MGM, AMZN, IBM, TSLA, GOOG and the S&P 500 index.
 
+## 4. Own experiments
+
+| Notebook | Content |
+| --- | --- |
+| `kaggle_intro_to_ml.ipynb` | Kaggle's *Intro to Machine Learning* on the Melbourne housing data: decision tree, train/validation split, overfitting vs. tree depth (MAE curve), random forest. Reads `data/melb_data.csv`, not committed: download the *Melbourne Housing Snapshot* from Kaggle |
+| `learn_a_function.ipynb` | A small network that learns a function, first R→R then R²→R: first with PyTorch, then from scratch (in Italian) |
+
 ## Running the notebooks
 
 Click the Colab badge at the top of a notebook — the recommended route for the
